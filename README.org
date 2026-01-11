@@ -1,0 +1,15 @@
+* VP Simple Windows
+
+slstatus-like program to add simple interactivity to dwm status bar.
+
+*features*
+
+- time/date widgets
+- hoverable popup calendar
+
+*TBD*
+
+- cpu/memory/disk usage with some perf charts
+- keyboard layout switch
+- some fast switch UI buttons?
+- maybe? full topbar replacement
